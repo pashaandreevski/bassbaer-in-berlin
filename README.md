@@ -4,7 +4,7 @@ A bear with a boombox makes grumpy Berlin dance. Early prototype, plays in the b
 
 **Play:** https://pashaandreevski.github.io/bassbaer-in-berlin/
 
-Wake up six grumpy crowds, then look for the star badges: four side quests are hidden behind doors around Checkpoint Charlie.
+Wake up ten grumpy crowds: every two teach the bear a new move. Then look for the star badges: four side quests are hidden behind doors around Checkpoint Charlie.
 
 Arrows run, Space move, Q and E or drag look around, Shift sprint, M map. On a phone: left thumb runs, right button moves, drag on the right to look around.
 
