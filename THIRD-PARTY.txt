@@ -1,4 +1,4 @@
-Emni wakes up Berlin uses:
+BassBär in Berlin uses:
 
 == three.js ==
 The MIT License

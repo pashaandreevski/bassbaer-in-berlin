@@ -1,8 +1,8 @@
-# Emni wakes up Berlin
+# BassBär in Berlin
 
 A bear with a boombox makes grumpy Berlin dance. Early prototype, plays in the browser on a laptop or a phone.
 
-**Play:** https://pashaandreevski.github.io/emni-berlin/
+**Play:** https://pashaandreevski.github.io/bassbaer-in-berlin/
 
 Arrows run, Space move, Q and E or drag look around, Shift sprint, M map. On a phone: left thumb runs, right button moves, drag on the right to look around.
 
