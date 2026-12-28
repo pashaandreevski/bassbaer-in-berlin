@@ -11,10 +11,11 @@ Free demo, runs in the browser on a laptop or a phone. No install, no account. A
 ## What you do
 
 - **Wake up ten grumpy crowds** around the real Checkpoint Charlie. Grey streets turn colourful when people dance.
-- **Build your own track.** Every place gives back one sound, and you pick one of three versions. At the end, share it as a video or a link.
+- **Build your own track.** Every place gives back one sound, and you pick one of three versions. Ten sounds later it is your own track.
 - **Learn three moves:** Ribbon, Undercover Bear and Carousel. Some crowds only want one of them, so look at the bubble.
 - **Find seven side quests:** carry a cake through a moving subway, sneak a sofa past sleeping neighbours, stack lost things, jump off a tower, become an antenna.
 - **Make the shark dance.**
+- **Challenge a friend.** Thirty seconds, one crowd: wake as many people as you can, then send a link. Your friend plays the same bear to your track and tries to beat your number.
 
 ## Controls
 
